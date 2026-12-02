@@ -1,0 +1,28 @@
+{
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #EEE3B0;
+color: #290044;
+}
+a {
+color: #500071;
+text-decoration: none;
+}
+a:hover {
+text-decoration: underline;
+}
+button {
+padding: 8px 16px;
+border: none;
+border-radius: 4px;
+background-color: #8A2A78;
+color: #EEE3B0;
+cursor: pointer;
+font-size: 14px;
+}
+button:hover {
+background-color: #500071;
+}
